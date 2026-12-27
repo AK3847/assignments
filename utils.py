@@ -16,13 +16,13 @@ REPO_ROOT = Path(__file__).resolve().parent
 
 # Student-facing configuration. Most students only edit these three lines.
 CONFIG_MODAL_ENVIRONMENT = "YOUR_MODAL_ENVIRONMENT"
-CONFIG_WANDB_ENTITY = "YOUR_WANDB_USERNAME_OR_TEAM"
-CONFIG_WANDB_PROJECT = "assignments"
+CONFIG_WANDB_ENTITY = "okabdul"
+CONFIG_WANDB_PROJECT = "dl_alchemy"
 
 # Where `launch_training_jobs` runs training: "modal" (the course default) or
 # "local" (this machine's CUDA GPUs, e.g. a rented GPU box; see gpu/README.md).
 # The environment variable DL_ALCHEMY_LAUNCH_BACKEND overrides this setting.
-CONFIG_LAUNCH_BACKEND = "modal"
+CONFIG_LAUNCH_BACKEND = "local"
 
 # Non-Modal users only: advanced local path overrides.
 # Leave these as None to use the default local directories.
