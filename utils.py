@@ -16,7 +16,7 @@ REPO_ROOT = Path(__file__).resolve().parent
 
 # Student-facing configuration. Most students only edit these three lines.
 CONFIG_MODAL_ENVIRONMENT = "YOUR_MODAL_ENVIRONMENT"
-CONFIG_WANDB_ENTITY = "okabdul"
+CONFIG_WANDB_ENTITY = "okabdulK"
 CONFIG_WANDB_PROJECT = "dl_alchemy"
 
 # Where `launch_training_jobs` runs training: "modal" (the course default) or
