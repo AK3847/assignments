@@ -11,11 +11,22 @@ dependencies = [
     "numpy",
     "requests",
     "sentencepiece",
-    "setuptools",  # Triton 3.2 imports this when torch.compile starts.
-    "torch==2.6.0",
+    "setuptools",  # Older Triton imports this when torch.compile starts.
+    # torch 2.7 is the first release line with Blackwell (RTX PRO 6000, sm_120) support.
+    "torch==2.7.1",
     "tqdm",
     "wandb==0.31.0",
 ]
 
 [tool.uv]
 package = false
+
+# On Linux, take torch from PyTorch's CUDA 12.8 index: the PyPI build lacks
+# kernels for Blackwell GPUs. macOS keeps the plain PyPI build.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
